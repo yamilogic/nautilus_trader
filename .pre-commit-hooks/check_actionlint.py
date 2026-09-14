@@ -32,6 +32,8 @@ from yaml.nodes import ScalarNode
 from yaml.nodes import SequenceNode
 
 
+import utils.transport
+import utils.session
 def _main() -> int:
     executable = shutil.which("actionlint")
     if executable is None:
